@@ -1,1 +1,0 @@
-import{r as e}from"./vendor.CDwUqM6P.js";export{e as domToCanvas};

@@ -1,0 +1,1 @@
+import"./modulepreload-polyfill.CYw-N27T.js";/* empty css                   */import{Yn as e}from"./monkeytype-utils.CqzWp-Nt.js";e(`/css/fa.min.css`,!0),document.getElementById(`page404`).classList.remove(`hidden`),document.getElementById(`page404`).classList.remove(`hidden`),document.querySelector(`header`).classList.add(`focus`),document.title=`404 Not Found | Monkeytype`;

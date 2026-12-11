@@ -1,1 +1,0 @@
-import{s as e}from"./vendor.CDwUqM6P.js";export default e();
