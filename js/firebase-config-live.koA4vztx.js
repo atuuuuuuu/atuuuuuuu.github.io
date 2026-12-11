@@ -1,0 +1,1 @@
+import{r as e}from"./rolldown-runtime.C9SGFHvD.js";var t=e({firebaseConfig:()=>n}),n={apiKey:``,authDomain:``,databaseURL:``,projectId:``,storageBucket:``,messagingSenderId:``,appId:``};export{t as n,n as t};
