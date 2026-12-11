@@ -2,6 +2,6 @@
 
 Built site of [atuuuuuuu/monkeytype](https://github.com/atuuuuuuu/monkeytype), a fork of [monkeytypegame/monkeytype](https://github.com/monkeytypegame/monkeytype) (GPL-3.0). This is not the official Monkeytype.
 
-Added: a "missed" button next to zen (and an "all time" option in the practice words popup). The site counts the words you miss in every valid test (stored in your browser only) and builds a practice test from your most-missed words. See monkeytype issue #44.
+Added: a "missed" mode next to zen (10/25/50/100 words, stays on through restarts), a history page with every result saved in the browser (chart, personal bests, stats, retry), a weak letters keyboard heatmap with practice, achievements, a daily streak and 8 extra themes. No banners, notification bell or cookie popup.
 
 No backend: accounts, leaderboards and result saving don't work here.
