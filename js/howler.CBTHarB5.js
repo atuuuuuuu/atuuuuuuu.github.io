@@ -1,1 +1,0 @@
-import{s as e}from"./vendor.CYrHO4l-.js";export default e();
