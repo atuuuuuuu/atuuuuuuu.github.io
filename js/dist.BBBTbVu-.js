@@ -1,0 +1,1 @@
+import{c as e}from"./vendor.BBDL1422.js";export default e();
